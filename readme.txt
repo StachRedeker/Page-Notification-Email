@@ -3,7 +3,7 @@ Contributors: stachredeker
 Tags: email, notification, meta box, settings, post types
 Requires at least: 5.3
 Requires PHP: 7.0
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: 1.0.0
 License: GPLv3 or later
 License URI: https://gnu.org/licenses/gpl-3.0.html
@@ -24,12 +24,10 @@ Page Notification Email puts and end to manually informing stakeholders when a p
 
 == Frequently Asked Questions ==
 = Q: Is HTML allowed in the email message? =
-A: Yes, the email message supports HTML formatting. This allows you to include styling and links in your
-   notification message.
+A: Yes, the email message supports HTML formatting. This allows you to include styling and links in your notification message.
 
 = Q: Can I enable the meta box on custom post types? =
-A: Definitely. The settings page lets you select which public post types will display the meta box. By default,
-   only Pages and Posts are enabled, but you can add other post types as needed.
+A: Definitely. The settings page lets you select which public post types will display the meta box. By default, only Pages and Posts are enabled, but you can add other post types as needed.
 
 == Changelog ==
 = 1.0 =
